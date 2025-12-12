@@ -1,0 +1,26 @@
+{
+  "name": "sig-kebencanaan",
+  "version": "0.0.1",
+  "type": "module",
+  "private": true,
+  "description": "SIG Kebencanaan - peta interaktif bencana Indonesia (Leaflet + Vite + Tailwind).",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "leaflet.heat": "^0.2.0",
+    "leaflet.markercluster": "^1.5.3"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "vite": "^5.2.8",
+    "vitest": "^1.6.0"
+  }
+}

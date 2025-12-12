@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply font-body text-slate-800 bg-slate-50;
+}
+
+.glow-card {
+  @apply transition duration-300 ease-out;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+}
+
+.glow-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.14);
+}
+
+.button-primary {
+  @apply inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-white font-semibold shadow-soft transition hover:translate-y-[-1px] hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary;
+}
+
+.button-secondary {
+  @apply inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-slate-700 font-semibold transition hover:border-primary/60 hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary;
+}
+
+.badge {
+  @apply rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-wide;
+}
+
+.badge-flood { @apply bg-blue-100 text-blue-700; }
+.badge-eruption { @apply bg-red-100 text-red-700; }
+.badge-fire { @apply bg-amber-100 text-amber-800; }
+
+.timeline-item {
+  @apply p-4 rounded-2xl bg-white shadow-sm border border-slate-100 hover:border-primary/60 hover:shadow-md transition;
+}
+
+.timeline-item.active {
+  @apply border-primary shadow-lg;
+}
+
+.leaflet-container {
+  @apply rounded-3xl shadow-soft border border-slate-100;
+}
+
+#map {
+  height: 540px;
+  min-height: 320px;
+}
+
+@media (min-width: 1024px) {
+  #map { height: 720px; }
+}
+
+.fab {
+  @apply fixed bottom-6 right-6 z-30 rounded-full bg-dark text-white px-4 py-3 shadow-soft transition hover:-translate-y-1 hover:shadow-xl;
+}

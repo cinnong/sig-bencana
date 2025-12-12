@@ -1,0 +1,563 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-001",
+        "title": "Banjir Bandang Sumatera Barat",
+        "type": "flood",
+        "datetime": "2025-05-12T09:30:00+07:00",
+        "severity": "high",
+        "province": "Sumatera Barat",
+        "location": "Kabupaten Pesisir Selatan",
+        "casualties": { "fatalities": 5, "injured": 26, "displaced": 820 },
+        "source": "CNN Indonesia",
+        "source_url": "https://www.cnnindonesia.com/nasional",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://images.unsplash.com/photo-1508182311256-e3f7d5c0312f?auto=format&fit=crop&w=900&q=60",
+            "caption": "Tim SAR mengevakuasi warga terdampak banjir"
+          },
+          {
+            "type": "video",
+            "url": "https://www.youtube.com/watch?v=example-flood1",
+            "caption": "Laporan lapangan banjir Pesisir Selatan"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [100.615, -1.641]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-002",
+        "title": "Erupsi Gunung Semeru",
+        "type": "eruption",
+        "datetime": "2025-06-01T07:15:00+07:00",
+        "severity": "high",
+        "province": "Jawa Timur",
+        "location": "Kabupaten Lumajang",
+        "casualties": { "fatalities": 2, "injured": 18, "displaced": 430 },
+        "source": "Antara",
+        "source_url": "https://www.antaranews.com/",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://images.unsplash.com/photo-1505678261036-a3fcc5e884ee?auto=format&fit=crop&w=900&q=60",
+            "caption": "Kolom asap erupsi Semeru"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.922, -8.108]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-003",
+        "title": "Kebakaran Gedung Perkantoran Jakarta",
+        "type": "fire",
+        "datetime": "2025-06-08T20:45:00+07:00",
+        "severity": "medium",
+        "province": "DKI Jakarta",
+        "location": "Jakarta Pusat",
+        "casualties": { "fatalities": 1, "injured": 12, "displaced": 0 },
+        "source": "Kompas",
+        "source_url": "https://megapolitan.kompas.com/",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://images.unsplash.com/photo-1504215680853-026ed2a45def?auto=format&fit=crop&w=900&q=60",
+            "caption": "Asap tebal membumbung dari gedung"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.827, -6.175]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-004",
+        "title": "Banjir Kali Martapura",
+        "type": "flood",
+        "datetime": "2025-06-05T05:30:00+08:00",
+        "severity": "medium",
+        "province": "Kalimantan Selatan",
+        "location": "Kota Banjarmasin",
+        "casualties": { "fatalities": 0, "injured": 6, "displaced": 210 },
+        "source": "Detik",
+        "source_url": "https://news.detik.com/",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=900&q=60",
+            "caption": "Jalan utama Banjarmasin tergenang"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [114.589, -3.318]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-005",
+        "title": "Kebakaran Permukiman Padat Surabaya",
+        "type": "fire",
+        "datetime": "2025-06-03T14:10:00+07:00",
+        "severity": "low",
+        "province": "Jawa Timur",
+        "location": "Kecamatan Simokerto",
+        "casualties": { "fatalities": 0, "injured": 4, "displaced": 65 },
+        "source": "Jawa Pos",
+        "source_url": "https://www.jawapos.com/",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=60",
+            "caption": "Pemadaman di gang sempit Surabaya"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.746, -7.245]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-006",
+        "title": "Banjir Kota Banda Aceh",
+        "type": "flood",
+        "datetime": "2025-06-10T04:50:00+07:00",
+        "severity": "medium",
+        "province": "Aceh",
+        "location": "Kota Banda Aceh",
+        "casualties": { "fatalities": 0, "injured": 3, "displaced": 340 },
+        "source": "Serambi News",
+        "source_url": "https://aceh.tribunnews.com/",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://images.unsplash.com/photo-1521207418485-99c705420785?auto=format&fit=crop&w=900&q=60",
+            "caption": "Air setinggi lutut di jalan utama Banda Aceh"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [95.317, 5.554]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-007",
+        "title": "Erupsi Gunung Ruang",
+        "type": "eruption",
+        "datetime": "2025-04-30T18:40:00+08:00",
+        "severity": "high",
+        "province": "Sulawesi Utara",
+        "location": "Kabupaten Kepulauan Sangihe",
+        "casualties": { "fatalities": 0, "injured": 9, "displaced": 950 },
+        "source": "BNPB / Kompas",
+        "source_url": "https://nasional.kompas.com/",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=60",
+            "caption": "Awan panas terlihat dari laut"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [125.354, 3.731]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-008",
+        "title": "Kebakaran Lahan Gambut Riau",
+        "type": "fire",
+        "datetime": "2025-06-06T13:25:00+07:00",
+        "severity": "high",
+        "province": "Riau",
+        "location": "Kabupaten Pelalawan",
+        "casualties": { "fatalities": 0, "injured": 7, "displaced": 0 },
+        "source": "Tempo",
+        "source_url": "https://nasional.tempo.co/",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=900&q=60",
+            "caption": "Asap pekat dari lahan gambut"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.842, 0.300]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-009",
+        "title": "Banjir Bandang Pegunungan Papua",
+        "type": "flood",
+        "datetime": "2025-06-09T02:20:00+09:00",
+        "severity": "high",
+        "province": "Papua Pegunungan",
+        "location": "Kabupaten Jayawijaya",
+        "casualties": { "fatalities": 3, "injured": 14, "displaced": 260 },
+        "source": "Jubi",
+        "source_url": "https://jubi.id/",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=60",
+            "caption": "Material kayu dan lumpur di lembah"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [138.956, -4.097]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-010",
+        "title": "Kebakaran Pasar Mardika Ambon",
+        "type": "fire",
+        "datetime": "2025-06-04T23:10:00+09:00",
+        "severity": "medium",
+        "province": "Maluku",
+        "location": "Kota Ambon",
+        "casualties": { "fatalities": 0, "injured": 5, "displaced": 40 },
+        "source": "CNN Indonesia",
+        "source_url": "https://www.cnnindonesia.com/nasional",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=900&q=60",
+            "caption": "Api membesar di kios pasar malam"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [128.183, -3.696]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-011",
+        "title": "Banjir Medan dan Deli Serdang",
+        "type": "flood",
+        "datetime": "2025-06-07T05:20:00+07:00",
+        "severity": "medium",
+        "province": "Sumatera Utara",
+        "location": "Medan & Deli Serdang",
+        "casualties": { "fatalities": 0, "injured": 5, "displaced": 520 },
+        "source": "Detik Sumut",
+        "source_url": "https://sumut.detik.com/",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=900&q=60",
+            "caption": "Jalan protokol Medan tergenang"
+          }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [98.674, 3.595] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-012",
+        "title": "Kebakaran Gudang Tangerang",
+        "type": "fire",
+        "datetime": "2025-06-06T16:40:00+07:00",
+        "severity": "medium",
+        "province": "Banten",
+        "location": "Kota Tangerang",
+        "casualties": { "fatalities": 0, "injured": 11, "displaced": 0 },
+        "source": "Kompas Megapolitan",
+        "source_url": "https://megapolitan.kompas.com/",
+        "media": [
+          {
+            "type": "image",
+            "url": "https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?auto=format&fit=crop&w=900&q=60",
+            "caption": "Asap hitam di kawasan industri"
+          }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [106.63, -6.18] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-013",
+        "title": "Banjir Kota Cirebon",
+        "type": "flood",
+        "datetime": "2025-06-02T03:15:00+07:00",
+        "severity": "medium",
+        "province": "Jawa Barat",
+        "location": "Kota Cirebon",
+        "casualties": { "fatalities": 0, "injured": 2, "displaced": 190 },
+        "source": "Tempo Jabar",
+        "source_url": "https://bandung.tempo.co/",
+        "media": [
+          { "type": "image", "url": "https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=900&q=60", "caption": "Perumahan tergenang di Cirebon" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [108.55, -6.71] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-014",
+        "title": "Kebakaran Ruko Denpasar",
+        "type": "fire",
+        "datetime": "2025-06-09T21:05:00+08:00",
+        "severity": "medium",
+        "province": "Bali",
+        "location": "Kota Denpasar",
+        "casualties": { "fatalities": 0, "injured": 6, "displaced": 12 },
+        "source": "CNN Indonesia",
+        "source_url": "https://www.cnnindonesia.com/nasional",
+        "media": [
+          { "type": "image", "url": "https://images.unsplash.com/photo-1502759683299-cdcd6974244f?auto=format&fit=crop&w=900&q=60", "caption": "Petugas memadamkan ruko dua lantai" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [115.216, -8.65] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-015",
+        "title": "Banjir Bandang Kupang",
+        "type": "flood",
+        "datetime": "2025-06-03T06:00:00+08:00",
+        "severity": "high",
+        "province": "Nusa Tenggara Timur",
+        "location": "Kota Kupang",
+        "casualties": { "fatalities": 1, "injured": 8, "displaced": 380 },
+        "source": "Antara NTT",
+        "source_url": "https://kupang.antaranews.com/",
+        "media": [
+          { "type": "image", "url": "https://images.unsplash.com/photo-1496564203457-11bb1332c400?auto=format&fit=crop&w=900&q=60", "caption": "Jembatan terputus di Kupang" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [123.606, -10.177] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-016",
+        "title": "Banjir Mataram",
+        "type": "flood",
+        "datetime": "2025-06-04T04:45:00+08:00",
+        "severity": "medium",
+        "province": "Nusa Tenggara Barat",
+        "location": "Kota Mataram",
+        "casualties": { "fatalities": 0, "injured": 3, "displaced": 210 },
+        "source": "Tribun Lombok",
+        "source_url": "https://lombok.tribunnews.com/",
+        "media": [
+          { "type": "image", "url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=60", "caption": "Permukiman tergenang di Mataram" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [116.1, -8.583] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-017",
+        "title": "Banjir Kota Pontianak",
+        "type": "flood",
+        "datetime": "2025-06-08T08:10:00+07:00",
+        "severity": "medium",
+        "province": "Kalimantan Barat",
+        "location": "Kota Pontianak",
+        "casualties": { "fatalities": 0, "injured": 2, "displaced": 260 },
+        "source": "Kompas Regional",
+        "source_url": "https://regional.kompas.com/",
+        "media": [
+          { "type": "image", "url": "https://images.unsplash.com/photo-1423477181696-ec0477264fee?auto=format&fit=crop&w=900&q=60", "caption": "Perahu melintas di jalan tergenang" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [109.336, -0.026] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-018",
+        "title": "Banjir Palangkaraya",
+        "type": "flood",
+        "datetime": "2025-06-07T07:00:00+07:00",
+        "severity": "medium",
+        "province": "Kalimantan Tengah",
+        "location": "Kota Palangkaraya",
+        "casualties": { "fatalities": 0, "injured": 1, "displaced": 180 },
+        "source": "Detik Kalimantan",
+        "source_url": "https://www.detik.com/kalimantan/",
+        "media": [
+          { "type": "image", "url": "https://images.unsplash.com/photo-1456428199391-a3b1cb5e93ab?auto=format&fit=crop&w=900&q=60", "caption": "Banjir merendam pemukiman bantaran sungai" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [113.916, -2.209] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-019",
+        "title": "Kebakaran Permukiman Balikpapan",
+        "type": "fire",
+        "datetime": "2025-06-02T19:25:00+08:00",
+        "severity": "high",
+        "province": "Kalimantan Timur",
+        "location": "Kota Balikpapan",
+        "casualties": { "fatalities": 1, "injured": 9, "displaced": 95 },
+        "source": "Tempo",
+        "source_url": "https://nasional.tempo.co/",
+        "media": [
+          { "type": "image", "url": "https://images.unsplash.com/photo-1494500764479-0c8f2919a3d8?auto=format&fit=crop&w=900&q=60", "caption": "Api membakar deretan rumah kayu" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [116.86, -1.242] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-020",
+        "title": "Kebakaran Pasar Tarakan",
+        "type": "fire",
+        "datetime": "2025-06-05T22:35:00+08:00",
+        "severity": "medium",
+        "province": "Kalimantan Utara",
+        "location": "Kota Tarakan",
+        "casualties": { "fatalities": 0, "injured": 4, "displaced": 55 },
+        "source": "Kompas Regional",
+        "source_url": "https://regional.kompas.com/",
+        "media": [
+          { "type": "image", "url": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=60", "caption": "Pemadaman di area pasar tradisional" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [117.569, 3.3] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-021",
+        "title": "Banjir Bandang Palu",
+        "type": "flood",
+        "datetime": "2025-06-06T02:50:00+08:00",
+        "severity": "high",
+        "province": "Sulawesi Tengah",
+        "location": "Kota Palu",
+        "casualties": { "fatalities": 1, "injured": 7, "displaced": 310 },
+        "source": "CNN Indonesia",
+        "source_url": "https://www.cnnindonesia.com/nasional",
+        "media": [
+          { "type": "image", "url": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=60", "caption": "Material lumpur menutup jalan di Palu" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [119.874, -0.899] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-022",
+        "title": "Kebakaran Rumah Deret Makassar",
+        "type": "fire",
+        "datetime": "2025-06-03T18:55:00+08:00",
+        "severity": "medium",
+        "province": "Sulawesi Selatan",
+        "location": "Kota Makassar",
+        "casualties": { "fatalities": 0, "injured": 10, "displaced": 70 },
+        "source": "Detik Sulsel",
+        "source_url": "https://www.detik.com/sulsel/",
+        "media": [
+          { "type": "image", "url": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=60", "caption": "Barisan rumah deret terbakar" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [119.424, -5.147] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-023",
+        "title": "Banjir Kendari",
+        "type": "flood",
+        "datetime": "2025-06-05T09:20:00+08:00",
+        "severity": "medium",
+        "province": "Sulawesi Tenggara",
+        "location": "Kota Kendari",
+        "casualties": { "fatalities": 0, "injured": 4, "displaced": 240 },
+        "source": "Antara Kendari",
+        "source_url": "https://kendari.antaranews.com/",
+        "media": [
+          { "type": "image", "url": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=900&q=60", "caption": "Warga mengevakuasi barang di Kendari" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [122.518, -3.998] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-024",
+        "title": "Banjir Sungai Bone Bolango",
+        "type": "flood",
+        "datetime": "2025-06-04T01:40:00+08:00",
+        "severity": "medium",
+        "province": "Gorontalo",
+        "location": "Kabupaten Bone Bolango",
+        "casualties": { "fatalities": 0, "injured": 2, "displaced": 180 },
+        "source": "CNN Indonesia",
+        "source_url": "https://www.cnnindonesia.com/nasional",
+        "media": [
+          { "type": "image", "url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=60", "caption": "Air meluap ke jalan desa" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [123.059, 0.543] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ID-2024-025",
+        "title": "Banjir Manokwari",
+        "type": "flood",
+        "datetime": "2025-06-01T23:30:00+09:00",
+        "severity": "high",
+        "province": "Papua Barat",
+        "location": "Kota Manokwari",
+        "casualties": { "fatalities": 1, "injured": 5, "displaced": 210 },
+        "source": "Tribun Papua Barat",
+        "source_url": "https://papuabarat.tribunnews.com/",
+        "media": [
+          { "type": "image", "url": "https://images.unsplash.com/photo-1421809313281-48f03fa45e9f?auto=format&fit=crop&w=900&q=60", "caption": "Banjir malam hari di Manokwari" }
+        ]
+      },
+      "geometry": { "type": "Point", "coordinates": [134.062, -0.871] }
+    }
+  ]
+}
